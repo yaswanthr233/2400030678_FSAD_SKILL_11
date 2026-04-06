@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Yaswanth Reddy",
+    "email": "yaswanth.reddy@kluniversity.in",
+    "phone": "+91 9876543210",
+    "role": "Student"
+  },
+  {
+    "id": 2,
+    "name": "Priya Sharma",
+    "email": "priya.sharma@kluniversity.in",
+    "phone": "+91 9876543211",
+    "role": "Student"
+  },
+  {
+    "id": 3,
+    "name": "Aditya Kumar",
+    "email": "aditya.kumar@kluniversity.in",
+    "phone": "+91 9876543212",
+    "role": "Student"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Ramesh Babu",
+    "email": "ramesh.babu@kluniversity.in",
+    "phone": "+91 9876543213",
+    "role": "Faculty"
+  },
+  {
+    "id": 5,
+    "name": "Sneha Patel",
+    "email": "sneha.patel@kluniversity.in",
+    "phone": "+91 9876543214",
+    "role": "Student"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Kavitha Nair",
+    "email": "kavitha.nair@kluniversity.in",
+    "phone": "+91 9876543215",
+    "role": "Faculty"
+  }
+]
